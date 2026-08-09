@@ -43,7 +43,7 @@ public class SeleniumTest {
         driver.findElement(By.id("login-button"))
                 .click();
 
-        //Thread.sleep(10000);
+        Thread.sleep(10000);
         assertTrue(
                 driver.getCurrentUrl().contains("inventory.html")
         );
