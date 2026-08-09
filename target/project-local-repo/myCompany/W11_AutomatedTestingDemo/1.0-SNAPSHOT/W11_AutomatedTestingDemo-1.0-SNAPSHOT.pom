@@ -52,5 +52,17 @@
         </dependency>
 
     </dependencies>
+   
+    <build>
+        <plugins>
 
+            <plugin>
+                <groupId>io.qameta.allure</groupId>
+                <artifactId>allure-maven</artifactId>
+                <version>3.0.2</version>
+            </plugin>
+
+        </plugins>
+    </build>
+    
 </project>
